@@ -1,8 +1,8 @@
 # 👋 Hallo, ich bin Johannes
 
-Technik begeistert mich schon seit vielen Jahren. Besonders spannend finde ich alles, was sich automatisieren, vernetzen oder intelligenter gestalten lässt.
+Technik begeistert mich schon seit vielen Jahren. Mein Weg begann mit einer Ausbildung zum **Elektroniker für Betriebstechnik**, die ich später durch eine Weiterbildung zum **Elektrotechniker-Handwerksmeister** ergänzt habe.
 
-In meiner Freizeit beschäftige ich mich vor allem mit Smart-Home-Technologien, Energiemanagement und Open-Source-Lösungen. Dabei geht es mir nicht nur darum, bestehende Systeme zu nutzen, sondern auch darum zu verstehen, wie sie funktionieren und wie man sie optimal miteinander verbindet.
+Besonders spannend finde ich alles, was sich automatisieren, vernetzen oder intelligenter gestalten lässt. In meiner Freizeit beschäftige ich mich vor allem mit Smart-Home-Technologien, Energiemanagement und Open-Source-Lösungen. Dabei geht es mir nicht nur darum, bestehende Systeme zu nutzen, sondern auch darum zu verstehen, wie sie funktionieren und wie man sie optimal miteinander verbindet.
 
 ## 🏠 Meine Interessen
 
@@ -26,7 +26,9 @@ In meiner Freizeit beschäftige ich mich vor allem mit Smart-Home-Technologien, 
 
 ## 🚀 Was mich antreibt
 
-Mich fasziniert die Verbindung von Hardware und Software. Ich habe Freude daran, Systeme miteinander zu verknüpfen, Daten nutzbar zu machen und praktische Lösungen für reale Probleme zu entwickeln.
+Mich fasziniert die Verbindung von Hardware und Software. Durch meinen elektrotechnischen Hintergrund interessiere ich mich besonders für die Schnittstelle zwischen klassischer Elektrotechnik, Energieversorgung und moderner IT.
+
+Ich habe Freude daran, Systeme miteinander zu verknüpfen, Daten nutzbar zu machen und praktische Lösungen für reale Probleme zu entwickeln.
 
 Oft beginnt ein Projekt mit dem Gedanken:
 
@@ -36,10 +38,15 @@ Und meistens entsteht daraus ein neues Smart-Home-, Netzwerk- oder Energieprojek
 
 ## 📚 Aktuell beschäftige ich mich mit
 
-- Home Assistant Automationen
+- Home-Assistant-Automationen
 - Energiemanagement und Laststeuerung
 - Modbus-Kommunikation
 - Netzwerk- und Infrastrukturthemen
 - Open-Source-Lösungen für das vernetzte Zuhause
+- Integration von Energie- und Verbrauchsdaten
 
-Danke für deinen Besuch auf meinem Profil! 😊
+## ⚡ Mein Motto
+
+Technik soll nicht komplizierter werden, sondern den Alltag einfacher machen.
+
+Vielen Dank für deinen Besuch auf meinem Profil! 😊
